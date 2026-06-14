@@ -32,8 +32,6 @@ Output:
 
 Installing custom plugins in Vencord requires you to build Vencord from source, as the standard installer doesn't support a simple "drag-and-drop" folder for external plugins.
 
-Here is the quick breakdown of how to do it:
-
 ### 1. Prerequisites
 
 You will need a few developer tools installed on your PC first:
@@ -42,7 +40,29 @@ You will need a few developer tools installed on your PC first:
 - **Node.js**
 - **pnpm** (Install via terminal using `npm i -g pnpm`)
 
-### 2. Set Up Vencord from Source
+---
+
+### ⚡ Quick Setup (One-Click Copy)
+
+If you already have the prerequisites installed, hover over the code blocks below and click the **Copy** button on the right to copy the entire installation script. Then paste and run it in your terminal:
+
+#### For Bash / Zsh / Git Bash:
+```bash
+git clone https://github.com/Vendicated/Vencord.git && cd Vencord && pnpm install --frozen-lockfile && mkdir -p src/userplugins && cd src/userplugins && git clone https://github.com/daominhwysi/vencord-latex.git && cd ../.. && pnpm build && pnpm inject
+```
+
+#### For PowerShell:
+```powershell
+git clone https://github.com/Vendicated/Vencord.git; cd Vencord; pnpm install --frozen-lockfile; New-Item -ItemType Directory -Force -Path src/userplugins; cd src/userplugins; git clone https://github.com/daominhwysi/vencord-latex.git; cd ../..; pnpm build; pnpm inject
+```
+
+---
+
+### Step-by-Step Installation
+
+If you prefer to run the commands one by one, follow the steps below:
+
+#### 2. Set Up Vencord from Source
 
 1. Open your terminal or command prompt and clone the official Vencord repository:
 
@@ -62,20 +82,20 @@ cd Vencord
 pnpm install --frozen-lockfile
 ```
 
-### 3. Add Your Custom Plugins
+#### 3. Add Your Custom Plugins
 
 1. Inside your `Vencord` folder, navigate into the `src` directory.
 2. Create a brand new folder named exactly **`userplugins`** (if it doesn't already exist).
-3. Clone or paste your custom plugin into this folder. For example:
+3. Clone this plugin into that folder:
 
 ```bash
 cd src/userplugins
-git clone <URL_OF_CUSTOM_PLUGIN>
+git clone https://github.com/daominhwysi/vencord-latex.git
 ```
 
 _(Ensure the plugin files or its folder sit directly under `src/userplugins/`)_
 
-### 4. Build and Inject
+#### 4. Build and Inject
 
 1. Head back to the root `Vencord` folder in your terminal and run the build command:
 
