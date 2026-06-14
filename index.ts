@@ -21,7 +21,7 @@ const pendingNodes = new Set<Element>();
 let debounceTimeoutId: number | null = null;
 
 // Move regex definition and sanitization to module scope to avoid re-allocation in loops
-const UNICODE_RE = /\\unicode/;
+const UNICODE_RE = /\\unicode/g;
 const sanitize = (x: string) => x.replaceAll(UNICODE_RE, "");
 
 /**
