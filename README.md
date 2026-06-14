@@ -96,14 +96,16 @@ Once finished, open Discord, head over to **User Settings > Vencord > Plugins**,
 
 ## How to Use
 
-Simply write your LaTeX formulas and wrap them in inline code backticks, code blocks, or type them directly as plain text.
+To prevent Discord's built-in markdown parser from interfering with LaTeX formatting (such as converting underscores `_` to italics, or asterisks `*` to bold), **you must wrap your formulas inside backticks (inline code ` `).**
 
 ### Delimiters Supported
 
-- **Display Mode** (larger, centered equations on their own lines):
-  - `$$ E = mc^2 $$`
-  - `\[ \sum_{i=1}^n i = \frac{n(n+1)}{2} \]`
+When writing your formulas inside backticks, you can use the following delimiters:
 
-- **Inline Mode** (smaller equations that fit right inside the paragraph text):
-  - `$a^2 + b^2 = c^2$`
-  - `\( f(x) = \sin(x) \)`
+- **Display Mode** (renders larger, centered equations on their own line):
+  - Wrap in double dollar signs: `` `$$ E = mc^2 $$` ``
+  - Wrap in brackets: `` `\[ \sum_{i=1}^n i = \frac{n(n+1)}{2} \]` ``
+
+- **Inline Mode** (renders smaller equations inline with your paragraph text):
+  - Wrap in single dollar signs: `` `$a^2 + b^2 = c^2$` ``
+  - Wrap in parentheses: `` `\( f(x) = \sin(x) \)` ``
