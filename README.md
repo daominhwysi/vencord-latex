@@ -47,13 +47,15 @@ You will need a few developer tools installed on your PC first:
 If you already have the prerequisites installed, hover over the code blocks below and click the **Copy** button on the right to copy the entire installation script. Then paste and run it in your terminal:
 
 #### For Bash / Zsh / Git Bash:
+
 ```bash
-git clone https://github.com/Vendicated/Vencord.git && cd Vencord && pnpm install --frozen-lockfile && mkdir -p src/userplugins && cd src/userplugins && git clone https://github.com/daominhwysi/vencord-latex.git && cd ../.. && pnpm build && pnpm inject
+npm i -g pnpm && git clone https://github.com/Vendicated/Vencord.git && cd Vencord && pnpm install --frozen-lockfile && mkdir -p src/userplugins && cd src/userplugins && git clone https://github.com/daominhwysi/vencord-latex.git && cd ../.. && pnpm build && pnpm inject
 ```
 
 #### For PowerShell:
+
 ```powershell
-git clone https://github.com/Vendicated/Vencord.git; cd Vencord; pnpm install --frozen-lockfile; New-Item -ItemType Directory -Force -Path src/userplugins; cd src/userplugins; git clone https://github.com/daominhwysi/vencord-latex.git; cd ../..; pnpm build; pnpm inject
+npm i -g pnpm; git clone https://github.com/Vendicated/Vencord.git; cd Vencord; pnpm install --frozen-lockfile; New-Item -ItemType Directory -Force -Path src/userplugins; cd src/userplugins; git clone https://github.com/daominhwysi/vencord-latex.git; cd ../..; pnpm build; pnpm inject
 ```
 
 ---
