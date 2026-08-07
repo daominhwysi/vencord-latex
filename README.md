@@ -6,24 +6,20 @@ Example:
 
 Input:
 
-<details>
 <pre>
 In quantum field theory on curved spacetimes, the partition function `$Z[g]$` under a background metric `$g_{\mu\nu}$` is defined as a functional integral over the field configurations `$\phi$`:
 
-`$$Z[g] = \int \mathcal{D}\phi \, \exp\left( \frac{i}{\hbar} \int d^4x \sqrt{-g} \left( \frac{1}{2} g^{\mu\nu} \nabla_\mu \phi \nabla_\nu \phi - \frac{1}{2} \left( m^2 + \xi R \right) \phi^2 - V(\phi) \right) \right)$$`
+`$$Z[g] = \int \mathcal{D}\phi \exp \left( \frac{i}{\hbar} \int d^4 x \sqrt{-g} \left( \frac{1}{2} g^{\mu\nu} \nabla_\mu \phi \nabla_\nu \phi - \frac{1}{2} \left( m^2 + \xi R \right) \phi^2 - V(\phi) \right) \right)$$`
 
-Here, `$R$` represents the Ricci curvature scalar, which is defined via the contraction of the Riemann curvature tensor `$R^\alpha{}_{\beta\gamma\delta} = \partial_\gamma \Gamma^\alpha_{\delta\beta} - \partial_\delta \Gamma^\alpha_{\gamma\beta} + \Gamma^\alpha_{\gamma\lambda}\Gamma^\lambda_{\delta\beta} - \Gamma^\alpha_{\delta\lambda}\Gamma^\lambda_{\gamma\beta}$`. To compute the expectation value of the energy-momentum tensor `$\langle T_{\mu\nu} \rangle$`, we take the functional derivative of the effective action `$W = -i \ln Z$` with respect to the metric:
+Here, `$R$` represents the Ricci curvature scalar, which is defined via the contraction of the Riemann curvature tensor `$R^\alpha{}_{\beta\gamma\delta} = \partial_\gamma \Gamma^\alpha_{\delta\beta} - \partial_\delta \Gamma^\alpha_{\gamma\beta} + \Gamma^\alpha_{\gamma\lambda} \Gamma^\lambda_{\delta\beta} - \Gamma^\alpha_{\delta\lambda} \Gamma^\lambda_{\gamma\beta}$`. To compute the expectation value of the energy-momentum tensor `$\langle T_{\mu\nu} \rangle$`, we take the functional derivative of the effective action `$W = -i \ln Z$` with respect to the metric:
 
 `$$\langle T_{\mu\nu} \rangle = \frac{2}{\sqrt{-g}} \frac{\delta W}{\delta g^{\mu\nu}}$$`
 
 Due to ultraviolet divergences, we regularize the theory by analytical continuation to `$d = 4 - \epsilon$` dimensions, evaluating the one-loop effective action via the heat kernel expansion of the elliptic operator `$\mathcal{A} = -\Box + m^2 + \xi R$`:
 
-`$$K(\tau; x, y) = \langle x | e^{-\tau \mathcal{A}} | y \rangle \sim \frac{1}{(4\pi\tau)^{d/2}} e^{-\frac{\sigma(x,y)}{2\tau}} \sum_{n=0}^{\infty} a_n(x, y) \tau^n$$`
-
-where `$\sigma(x,y)$` is Synge’s world function, and the heat kernel coefficients `$a_n(x, x)$` dictate the counterterms required for renormalization.
+`$$K(\tau; x, y) = \langle x | e^{-\tau \mathcal{A}} | y \rangle \sim \frac{1}{(4\pi\tau)^{d/2}} e^{-\frac{\sigma(x,y)}{2\tau}} \sum_{n=0}^\infty a_n(x,y)\tau^n$$`
 
 </pre>
-</details>
 Output:
 
 ![alt text](docs/image.png)
